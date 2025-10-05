@@ -1,0 +1,7 @@
+On Day 3, we began the process of physically building the circuit for our Smart Posture Corrector. Almost immediately, we encountered several unexpected issues with our development board. Initially, we were working with the ESP32, but after repeated difficulties and unsuccessful attempts at troubleshooting, we made the decision to temporarily swap it out for an Arduino Uno in order to isolate and better understand the problems we were facing.
+
+After testing multiple boards—five in total—and with the valuable guidance of our mentor, we finally traced the root of the issue to a faulty connection with the IMU sensor. Once we identified this, we carefully soldered the pins of the IMU to ensure a stable and reliable connection. With that resolved, we were able to successfully upload our code and begin receiving accurate readings that reflected angular changes in neck posture.
+
+In addition to the IMU, we also managed to get the vibration motor functioning correctly alongside it, integrating both components into the same feedback loop. While this was underway, we ran parallel tests using a separate Arduino Uno board to assess the flex sensors. These tests confirmed that both the IMU and the flex sensors were operational and providing meaningful data.
+
+However, we did encounter a minor issue while attempting to connect the vibration motor as part of the complete circuit. As a result, we decided to postpone finalizing that part of the system to the following day to ensure we could troubleshoot it more thoroughly without rushing.
